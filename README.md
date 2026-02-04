@@ -11,8 +11,11 @@
 
 ## EXPERIENCE 
 
-### SGS | Electrical Engineering Trainee | July 2022 – Preesent 
-Working on Electrical Instruments Testing.
+### K-Electric | Assistant Manager | November 2023 – August 2025 
+Worked on Smart Meter Analysis.
+
+### SGS | Inspection Engineer | July 2022 – October 2023 
+Worked on Electrical Instruments Testing and Inspection.
 
 ### SGS | Electrical Engineering Intern | September 2021 – October 2021 
 Working on Electrical Instruments Testing.
@@ -23,6 +26,9 @@ Working on Electrical Instruments Testing.
 <br/>
 
 ## EDUCATION 
+
+### MS Computer Science | Sapienza Universitaria di Roma 
+(2025 – Present) 
 
 ### BE ELECTRICAL ENGINERING | NED UNIVERSITY OF ENGINEERING AND TECHNOLOGY 
 (2018 – 2022) | CGPA 3.1
