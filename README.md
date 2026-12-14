@@ -20,7 +20,7 @@ Worked on Electrical Instruments Testing and Inspection.
 ### SGS | Electrical Engineering Intern | September 2021 – October 2021 
 Working on Electrical Instruments Testing.
 
-### CSRD Lab NEDUET | IOT Intern | August 2022 – February 2021 
+### CSRD Lab NEDUET | IOT Intern | February 2021 – August 2022
 Working on Electrical Instruments Testing.
 
 <br/>
