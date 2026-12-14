@@ -5,7 +5,7 @@
 
 ### Email Address: muhammadimadazizkhan@gmail.com  
 ### GitHub Link: https://github.com/ImadAzizKhan
-### LinkedIn: https://www.linkedin.com/in/imadaziz/ 
+### LinkedIn: https://www.linkedin.com/in/imad-aziz-khan 
 
 <br/>
 
